@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:44:34Z",
-  "count": 55,
+  "generatedAt": "2026-12-30T11:12:43Z",
+  "count": 56,
   "files": [
     "data/category-01.xlsx",
     "data/category-02.xlsx",
@@ -49,6 +49,7 @@
     "data/sales-09.xlsx",
     "data/sales-10.xlsx",
     "data/sales-11.xlsx",
+    "data/sales-12-2026.xlsx",
     "data/sales-12.xlsx",
     "data/void-06.xlsx",
     "data/void-07.xlsx",
