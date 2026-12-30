@@ -2821,8 +2821,11 @@
           );
         };
 
-        const root = ReactDOM.createRoot(document.getElementById('root'));
-        root.render(<App />);
+        // เริ่ม React หลังสคริปต์นี้รันจบ เพราะ Adblock Plus จะหยุดสคริปต์ inline ที่เรียก addEventListener ระหว่างรัน (หน้าจะว่าง)
+        setTimeout(() => {
+          const root = ReactDOM.createRoot(document.getElementById('root'));
+          root.render(<App />);
+        }, 0);
     </script>
 
     <script>
